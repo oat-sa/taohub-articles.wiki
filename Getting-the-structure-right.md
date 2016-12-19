@@ -16,7 +16,7 @@ They can, but do not have to start with a section of meta data. Most meta data, 
 	     - some other tag	     
 	--> 
 ```
-Alterantive Syntax:
+Alternative Syntax:
 ```yaml
 	<!--
 	   created_at: 2016-12-19
