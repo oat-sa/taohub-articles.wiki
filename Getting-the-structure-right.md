@@ -37,6 +37,8 @@ Whatever you have to say.
 ## Resources
 If you are using images etc, place them in the directory *resources*.
 
+--- 
+
 [Comments and suggestions](https://github.com/oat-sa/taohub-articles/issues)
 
 
