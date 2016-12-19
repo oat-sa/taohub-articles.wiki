@@ -6,12 +6,12 @@ They can, but do not have to start with a section of meta data. Most meta data, 
 ### Examples
 ```yaml
 	<!--
-	   created_at: 2016-12-19
-	   contributors: 
-	     - Full Name or github login
+	   created_at: 2016-12-19 // overrides info from `commit`
+	   contributors:          // overrides info from `commit`, 
+	     - Full Name          // github login works as well
 	     - Another Name
-	   author: Main Author
-	   tags:
+	   author: Main Author    // works like contributors
+	   tags:                  // extends generated tag set
 	     - some tag
 	     - some other tag	     
 	--> 
