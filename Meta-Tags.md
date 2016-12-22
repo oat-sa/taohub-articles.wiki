@@ -41,4 +41,4 @@ This adds *Jane* and removes *John*
    authors: [-John Doe, -Jane Doe, Joe Dough]
 ```
 
-This works as above, *Joe Dough* however will be omitted. In other word you can mix + and - but not prefixed/non-prefixed or at least in the latter case it won't do anything with the non prefixed names.
+This works as above, *Joe Dough* however will be omitted. In other words you can mix `+` and `-` but not *prefixed/non-prefixed* or at least in the latter case it won't do anything with the non prefixed names.
