@@ -5,7 +5,7 @@ An author in this context is the person who first wrote an article, a contributo
 The log is pulled for every single file, the author is the first person who commited - all others are considered contributors.
 
 ### Based on meta tags
-If the meta tags `authors` or `contributors` are present they will override the information from the commit history. Both of them must be arrays. The forge articles for instance have been written by various people but all been committed to this repository by hte same person. In this case the meta information from the forge have been used to create meta tags.
+If the meta tags `authors` or `contributors` are present they will override the information from the commit history. Both of them must be arrays. The forge articles for instance have been written by various people but all been committed to this repository by the same user. In this case the meta information from the forge have been used to create meta tags.
 
 ```
    authors: [John Doe, ...]
