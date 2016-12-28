@@ -1,13 +1,13 @@
-Every file can have a set of *meta data* that are relevant to the TAO Hub. Most of them, such as authorship, creation date as well as a basic set of tags are taken from Github directly. You can however enhance or override them. The format used for meta data is YAML and it's enclosed by HTML comments `<!-- -->`. All meta can be changed at any time and will be taken in account with the next update.
+Every file can have a set of *meta data* that are relevant to the TAO Hub. The format used for meta data is YAML and it's enclosed by HTML comments `<!-- -->`. All meta can be changed at any time and will be taken in account with the next update.
 
 The syntax is like this:
 ```yaml
-	<!--
-	   created_at: 2016-12-19  # single entry
-	   contributors:           # multiple entries 
-	     - Full Name           
-	     - Another Name     
-	--> 
+    <!--
+       created_at: 2016-12-19  # single entry
+       contributors:           # multiple entries 
+         - Full Name           
+         - Another Name     
+    --> 
 ```
 
 ## Types of meta data
@@ -39,7 +39,7 @@ This is a bit of a complex matter for which a [dedicated chapter](Authors-and-Co
 #### Tags
 Tags associate an article with multiple topics and are typically displayed in a *tag cloud*. To avoid inconsistencies as much as possible you should follow some rules:
 
-- use *nouns* rather than verbs or other form
+- use nouns rather than verbs or other forms
 - start with an upper case letter and use regular spelling (no camel case etc.)
 - use singular
 - check the navigation for your topic at the TAO Hub - there might be already a tag that is similar enough to what you intended to use.
@@ -47,19 +47,19 @@ Tags associate an article with multiple topics and are typically displayed in a 
 ## Example
 It obviously makes little sense to use the below combination of parameters but this sums up the possibilities.
 ```yaml
-	<!--
-           parent: Parent Chapter  # Name of the parent chapter
-           toc: true               # Use this instead of the generated TOC
-           skip: true              # Don't publish this article (or unpublish it)       
-	   created_at: 2016-12-19  # overrides info from `commit`
-	   contributors:           # overrides info from `commit`, 
-	     - Full Name           # github login works as well
-	     - Another Name
-	   authors: 
-             - Main Author         # works like contributors
-	     - Another Name
-	   tags:                   # extends generated tag set
-	     - Some Tag
-	     - Some Other Tag	     
-	--> 
+    <!--
+        parent: Parent Chapter  # Name of the parent chapter
+        toc: true               # Use this instead of the generated TOC
+        skip: true              # Don't publish this article (or unpublish it)       
+        created_at: 2016-12-19  # overrides info from `commit`
+        contributors:           # overrides info from `commit`, 
+          - Full Name           # github login works as well
+          - Another Name
+        authors: 
+              - Main Author         # works like contributors
+          - Another Name
+        tags:                   # extends generated tag set
+          - Some Tag
+          - Some Other Tag	     
+    --> 
 ```
