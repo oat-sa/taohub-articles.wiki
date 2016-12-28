@@ -1,5 +1,5 @@
 ## Authors and Contributors
-An author in this context is the person who first wrote an article, a contributor is everybody else who made modifications or extensions. *Taohub* retrieves them in different ways.
+An author in this context is the person who first wrote an article, a contributor is everybody else who made modifications or extensions. *Tao Hub* retrieves them in different ways.
 
 ### Based on the commit history
 The log is pulled for every single file, the author is the first person who commited - all others are considered contributors.
