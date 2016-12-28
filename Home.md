@@ -1,3 +1,3 @@
-[Document Structure](Document Structure)
-    [Meta Data](Meta-Data)
-        [Authors and Contributors](Authors and Contributors)
+- [Document Structure](Document Structure)
+    - [Meta Data](Meta-Data)
+        - [Authors and Contributors](Authors and Contributors)
