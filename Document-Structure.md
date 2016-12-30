@@ -1,5 +1,5 @@
 <!--
-tagType: HubMeta
+tags: [TaoHub Meta:Document Structure]
 --> 
 
 > To assure consistency all articles, tutorials, FAQ etc. should follow a certain basic structure. 
