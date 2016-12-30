@@ -1,4 +1,4 @@
-Every file can have a set of *meta data* that are relevant to the TAO Hub. The format used for meta data is YAML and it's enclosed by HTML comments `<!-- -->`. All meta can be changed at any time and will be taken in account with the next update.
+> Every file can have a set of *meta data* that are relevant to the TAO Hub. The format used for meta data is YAML and it's enclosed by HTML comments `<!-- -->`. All meta can be changed at any time and will be taken in account with the next update.
 
 The syntax is like this:
 ```yaml
@@ -37,12 +37,7 @@ Set `created_at` respectively `updated_at` to the correct dates in the format `y
 This is a bit of a complex matter for which a [dedicated chapter](Authors-and-Contributors) exists.
 
 #### Tags
-Tags associate an article with multiple topics and are typically displayed in a *tag cloud*. To avoid inconsistencies as much as possible you should follow some rules:
-
-- use nouns rather than verbs or other forms
-- start with an upper case letter and use regular spelling (no camel case etc.)
-- use singular
-- check the navigation for your topic at the TAO Hub - there might be already a tag that is similar enough to what you intended to use.
+There is also a [dedicated chapter](Tags-and-Tag-Groups) on this topic.
 
 ## Example
 It obviously makes little sense to use the below combination of parameters but this sums up the possibilities.
