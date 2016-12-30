@@ -38,5 +38,3 @@ There are several ways to create Tag Groups, either with the syntax `Group:Tag` 
 
 ![Tags an Tag Groups](resources/tags-and-tag-groups.png)
 
-![Runner Life Cycle](resources/runner-flow.png)
-
