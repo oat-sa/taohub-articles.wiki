@@ -1,3 +1,7 @@
+<!--
+    tagType: HubMeta
+--> 
+
 > Every file can have a set of *meta data* that are relevant to the TAO Hub. The format used for meta data is YAML and it's enclosed by HTML comments `<!-- -->`. All meta can be changed at any time and will be taken in account with the next update.
 
 The syntax is like this:
