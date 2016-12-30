@@ -7,10 +7,10 @@ tagType: HubMeta
 The syntax is like this:
 ```yaml
     <!--
-       created_at: 2016-12-19  # single entry
-       contributors:           # multiple entries 
-         - Full Name           
-         - Another Name     
+    created_at: 2016-12-19  # single entry
+    contributors:           # multiple entries 
+      - Full Name           
+      - Another Name     
     --> 
 ```
 
@@ -52,19 +52,19 @@ There is also a [dedicated chapter](Tags-and-Tag-Groups) on this topic.
 It obviously makes little sense to use the below combination of parameters but this sums up the possibilities.
 ```yaml
     <!--
-        parent: Parent Chapter   # Name of the parent chapter
-        toc: true                # Use this instead of the generated TOC
-        skip: true               # Don't publish this article (or unpublish it)  
-        wiki: extension-tao-foo  # Don't publish this article (or unpublish it)      
-        created_at: 2016-12-19   # overrides info from `commit`
-        contributors:            # overrides info from `commit`, 
-          - Full Name            # github login works as well
-          - Another Name
-        authors: 
-              - Main Author      # works like contributors
-          - Another Name
-        tags:                    # extends generated tag set
-          - Some Tag
-          - Some Other Tag	     
+    parent: Parent Chapter   # Name of the parent chapter
+    toc: true                # Use this instead of the generated TOC
+    skip: true               # Don't publish this article (or unpublish it)  
+    wiki: extension-tao-foo  # Don't publish this article (or unpublish it)      
+    created_at: 2016-12-19   # overrides info from `commit`
+    contributors:            # overrides info from `commit`, 
+      - Full Name            # github login works as well
+      - Another Name
+    authors: 
+          - Main Author      # works like contributors
+      - Another Name
+    tags:                    # extends generated tag set
+      - Some Tag
+      - Some Other Tag       
     --> 
 ```
