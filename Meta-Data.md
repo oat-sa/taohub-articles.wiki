@@ -14,7 +14,7 @@ The syntax is like this:
 
 They can
 - set a document as index page
-- tell the compiler to discard a document 
+- tell the compiler to discard or to move a document 
 - inform about relationships to other documents
 - add meta information to the document
 
@@ -23,6 +23,11 @@ Some documents are typically used as an index - this is often the case with wiki
 
 ### Discard a document
 Maybe your article is unfinished, outdated, an index page that should not be used as such on the TAO Hub - if you want to avoid the publication on TAO Hub you can set `skip` to `true`.
+
+### Move a document
+Many of the documents from the TAO Forge are meant to be moved to an extension wiki eventually - if you  set `wiki` to `extension-name` the file will be moved to this wiki with the next update. 
+
+*Note: This feature is not implemented yet but you can start using the tag anyway just now.*
 
 ### Relationships to other documents
 If an article belongs to a category you can set `parent` to `Name of the Category`. This will have an effect on the document listing where all entries belonging to that category will be nested under the category name. Note that this works with one child-level only!
@@ -43,17 +48,18 @@ There is also a [dedicated chapter](Tags-and-Tag-Groups) on this topic.
 It obviously makes little sense to use the below combination of parameters but this sums up the possibilities.
 ```yaml
     <!--
-        parent: Parent Chapter  # Name of the parent chapter
-        toc: true               # Use this instead of the generated TOC
-        skip: true              # Don't publish this article (or unpublish it)       
-        created_at: 2016-12-19  # overrides info from `commit`
-        contributors:           # overrides info from `commit`, 
-          - Full Name           # github login works as well
+        parent: Parent Chapter   # Name of the parent chapter
+        toc: true                # Use this instead of the generated TOC
+        skip: true               # Don't publish this article (or unpublish it)  
+        wiki: extension-tao-foo  # Don't publish this article (or unpublish it)      
+        created_at: 2016-12-19   # overrides info from `commit`
+        contributors:            # overrides info from `commit`, 
+          - Full Name            # github login works as well
           - Another Name
         authors: 
-              - Main Author         # works like contributors
+              - Main Author      # works like contributors
           - Another Name
-        tags:                   # extends generated tag set
+        tags:                    # extends generated tag set
           - Some Tag
           - Some Other Tag	     
     --> 
