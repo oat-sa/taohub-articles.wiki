@@ -1,3 +1,7 @@
+<!--
+    tagType: HubMeta
+--> 
+
 > To assure consistency all articles, tutorials, FAQ etc. should follow a certain basic structure. 
 
 ## Meta Data
