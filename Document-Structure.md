@@ -1,4 +1,4 @@
-All articles, tutorials, FAQ etc. need follow a certain basic structure. 
+> To assure consistency all articles, tutorials, FAQ etc. should follow a certain basic structure. 
 
 ## Meta Data
 They can, but do not have to start with a section of meta data. Most meta data, such as authorship, creation date as well as a basic set of tags are taken from Github directly. You can however enhance or override them. The format used for meta data is YAML and it's enclosed by HTML comments `<!-- -->`.
