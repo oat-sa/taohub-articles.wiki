@@ -1,5 +1,5 @@
 <!--
-tags: [TaoHub Meta:Tags and Tag Groups]
+tags: ["TaoHub Meta:Meta Data"]
 --> 
 
 > Every file can have a set of *meta data* that are relevant to the TAO Hub. The format used for meta data is YAML and it's enclosed by HTML comments. All meta can be changed at any time and these changes will be taken in account with the next update.
