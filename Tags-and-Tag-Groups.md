@@ -1,3 +1,6 @@
+<!--
+    tagType: HubMeta
+--> 
 > Tags associate an article with multiple topics and are displayed under *Tags* in the site navigation. They can also be added to *Tag Groups* to better structure the navigation.
 
 Many tags and are generated during import based on other meta information. If a document for instance comes from an TAO extension (e. g. Rest API or Wiki articles) the name and description of the extension is used. Articles that originally have been part of the TAO Forge are enriched by meta data from the forge export. This chapter discusses how to edit the tags in the [markdown meta data](Meta-Data).
