@@ -1,6 +1,5 @@
 <!--
-toc: true   
-tags: ["TaoHub Meta:TOC"]    
+toc: true    
 --> 
 
 - [Document Structure](Document-Structure)
