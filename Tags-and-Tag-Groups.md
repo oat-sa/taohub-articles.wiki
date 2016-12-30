@@ -3,7 +3,7 @@
 Many tags and are generated during import based on other meta information. If a document for instance comes from an TAO extension (e. g. Rest API or Wiki articles) the name and description of the extension is used. Articles that originally have been part of the TAO Forge are enriched by meta data from the forge export. This chapter discusses how to edit the tags in the [markdown meta data](Meta-Data).
 
 ## Basic rules
-To avoid inconsistencies both, Tags and Tag Gropus should follow some rules:
+To avoid inconsistencies both, Tags and Tag Groups should follow some rules:
 
 - use nouns rather than verbs or other forms
 - start with an upper case letter and use regular spelling (no camel case etc.)
@@ -14,7 +14,7 @@ To avoid inconsistencies both, Tags and Tag Gropus should follow some rules:
 Tags are simply arrays in YAML syntax
 ```yaml
    tags: [Some Tag, Another Tag, ...]
-   // alternatively
+   # alternatively
    tags:
        - Some Tag
        - Another Tag
@@ -22,10 +22,10 @@ Tags are simply arrays in YAML syntax
 ```
 
 ## Tags in Groups
-There are several ways to create Tag Groups, either with the syntax `Group:Tag` or `[Group: [Tag, ...]]`
+There are several ways to create Tag Groups, either with the syntax `Group:Tag` or `[Group: [Tag, ...]]`. Note, that you **must use quotes** with the first pattern.
 ```yaml
-   tags: [Group:Some Tag, Group:Another Tag, Another Group:Yet another tag]
-   // alternatively
+   tags: ["Group:Some Tag", "Group:Another Tag", "Another Group:Yet another tag"]
+   # alternatively
    tags:
        Group:
            - Some Tag
