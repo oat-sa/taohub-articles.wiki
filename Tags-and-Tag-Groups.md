@@ -34,5 +34,9 @@ There are several ways to create Tag Groups, either with the syntax `Group:Tag` 
            - Yet another tag
            - ....
 ```
+## And what does this look like?
 
+![Tags an Tag Groups](resources/tags-and-tag-groups.png)
+
+![Runner Life Cycle](resources/runner-flow.png)
 
