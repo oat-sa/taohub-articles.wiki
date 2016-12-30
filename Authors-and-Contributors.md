@@ -1,5 +1,5 @@
 <!--
-tagType: HubMeta
+tags: [TaoHub Meta: Authors and Contributors]
 --> 
 
 > An *author* in this context is the person who first wrote an article, a *contributor* is everybody else who made modifications or extensions. *Tao Hub* retrieves them in different ways.
