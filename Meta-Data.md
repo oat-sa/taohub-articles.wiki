@@ -49,7 +49,7 @@ This is a bit of a complex matter for which a [dedicated chapter](Authors-and-Co
 There is also a [dedicated chapter](Tags-and-Tag-Groups) on this topic.
 
 ## Common pitfalls
-The YAML syntax is `key: value`, not `key:value` so there _must be a space_ behind the colon! 
+The YAML syntax is `key: value`, not `key:value` - there _must be a space_ behind the colon! 
 
 ## Example
 It obviously makes little sense to use the below combination of parameters but this sums up the possibilities.
