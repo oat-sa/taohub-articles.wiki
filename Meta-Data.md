@@ -64,7 +64,7 @@ It obviously makes little sense to use the below combination of parameters but t
       - Full Name            # github login works as well
       - Another Name
     authors: 
-          - Main Author      # works like contributors
+      - Main Author      # works like contributors
       - Another Name
     tags:                    # extends generated tag set
       - Some Tag
