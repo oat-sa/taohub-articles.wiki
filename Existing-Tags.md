@@ -1,4 +1,6 @@
-# Existing Tags
+<!--
+tags: ["TaoHub Meta:Existing Tags", "TaoHub Meta:Meta Data"]
+-->
 
 > Tags are organized in groups and per document type. Document types are based on the origin of the file, e. g. *Technical documentation* for all files that come from extension wikis. Groups are either generated based on available meta information or the result of the syntax `Group:Tag` in file’s meta data.
 
