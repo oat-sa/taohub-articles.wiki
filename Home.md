@@ -1,5 +1,5 @@
 <!--
-toc: true
+toc: false
 -->
 
 > These articles describe how to format your files and how to handle meta data.
