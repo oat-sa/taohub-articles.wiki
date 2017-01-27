@@ -28,7 +28,6 @@ This document is generated from the list of existing tags, **do not edit**.
       - test
       - LtiService
     - Extension
-      - Nccer delivery extension
       - Delivery Management
       - LTI library
       - QTI item model
