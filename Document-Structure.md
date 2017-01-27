@@ -10,9 +10,7 @@ They can, but do not have to start with a section of meta data. Most meta data, 
 [More about Meta Data](Meta Data)
 
 ## Document title
-Start every document with a title preceded by one hash. While obviously every article should be structured in a semantic manner the title element is extra important as it's used for the URL and such. Without a title the document will not appear in the TAO Hub.
-
-On wiki pages the the title will be generated from the file name and should therefor be omitted. Use `##` for the first level of headings.
+Start every document with a title preceded by `#`. While obviously every article should be structured in a semantic manner the title element is extra important as it's used for the URL and such. Without a title the document will not appear in the TAO Hub. An exception of this rule ar wiki pages. The title will be generated from the file name and should therefor be omitted. Use `##` for the first level of headings.
 
 ## Synopsis
 A short description of what the article is about. This is for instance used in every listing, e.g. the search results. This is not mandatory and can be ommited in shorter articles such as FAQ.
