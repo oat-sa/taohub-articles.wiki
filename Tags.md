@@ -5,7 +5,7 @@
 This document is generated from the list of existing tags, **do not edit**.
 
 
-  - **Technical documentation**
+  - Technical documentation
   
     - Test Runner
     
@@ -21,7 +21,7 @@ This document is generated from the list of existing tags, **do not edit**.
     
       - Test core extension
       
-  - **TAO Hub Documentation**
+  - TAO Hub Documentation
   
     - TaoHub Meta
     
@@ -33,7 +33,7 @@ This document is generated from the list of existing tags, **do not edit**.
     
       - Document Structure
       
-  - **Restful API**
+  - Restful API
   
     - RestApi
     
@@ -63,7 +63,7 @@ This document is generated from the list of existing tags, **do not edit**.
     
       - Result core extension
       
-  - **Tutorials**
+  - Tutorials
   
     - Forge
     
@@ -227,7 +227,7 @@ This document is generated from the list of existing tags, **do not edit**.
     
       - Groups
       
-  - **Changelogs**
+  - Changelogs
   
     - Changelogs
     
