@@ -1,5 +1,5 @@
 <!--
-toc: false
+skip: true
 -->
 
 > These articles describe how to format your files and how to handle meta data.
