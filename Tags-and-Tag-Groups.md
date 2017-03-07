@@ -16,25 +16,25 @@ To avoid inconsistencies both, Tags and Tag Groups should follow some rules:
 ## Vanilla syntax
 Tags are simply arrays in YAML syntax
 ```yaml
-   tags: [Some Tag, Another Tag, ...]
+   tags: ["Some Tag", "Another Tag", ...]
    # alternatively
    tags:
-       - Some Tag
-       - Another Tag
+       - "Some Tag"
+       - "Another Tag"
        - ....
 ```
 
 ## Tags in Groups
-There are several ways to create Tag Groups, either with the syntax `Group:Tag` or `[Group: [Tag, ...]]`. Note, that you **must use quotes** with the first pattern.
+There are several ways to create Tag Groups, either with the syntax `Group:Tag` or `[Group: [Tag, ...]]`. 
 ```yaml
    tags: ["Group:Some Tag", "Group:Another Tag", "Another Group:Yet another tag"]
    # alternatively
    tags:
        Group:
-           - Some Tag
-           - Another Tag
+           - "Some Tag"
+           - "Another Tag"
        Another Group:
-           - Yet another tag
+           - "Yet another tag"
            - ....
 ```
 ## And what does this look like?
