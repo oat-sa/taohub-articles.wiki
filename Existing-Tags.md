@@ -1,100 +1,107 @@
 <!--
 tags: ["TaoHub Meta:Existing Tags", "TaoHub Meta:Meta Data"]
+skip: true
 -->
 
 > Tags are organized in groups and per document type. Document types are based on the origin of the file, e. g. *Technical documentation* for all files that come from extension wikis. Groups are either generated based on available meta information or from the syntax `Group:Tag` in a file’s meta data. Only tags that are linked to public documents are listed.
 
 This document is generated from the list of existing tags, **do not edit**. <br>
-Last revision: 2017-03-10 16:59:19
+Last revision: 2017-03-17 10:33:31
   - **Section: Technical Documentation**
 
+    - Group: Extension
+      - Test core extension
+      - QTI test model
+      - LTI library
+      - extension-tao-dac-simple
+      - LTI Client Diagnostic
+      - LTI Delivery Tool Provider
+      - LTI Proctoring
+      - QTI test model
+      - TAO Rest API documentation
     - Group: Theme Toolkit
+      - Item Structure
+      - Modifying Interactions
       - TAO Extension
       - Working with Grunt
       - Fonts
-      - Item Structure
-      - Modifying Interactions
-    - Group: Extension
-      - LTI library
-      - Test core extension
-      - QTI test model
     - Group: Test Runner
-      - Configuration
       - New Test Runner
       - Plugins
+      - Configuration
   - **Section: TAO Hub Documentation**
 
     - Group: TaoHub Meta
+      - Meta Data
+      - Existing Tags
       - Tags and Tag Groups
       - Document Structure
       - Authors and Contributors
-      - Meta Data
-      - Existing Tags
   - **Section: Style Guide**
 
     - Group: Style Guide
-      - Buttons
-      - Feedback Messages
-      - Inline Elements
       - Block Elements
       - Colors
       - Icons
       - Checkboxes and Radio buttons
       - Grids
       - Tables
+      - Buttons
+      - Feedback Messages
+      - Inline Elements
   - **Section: Restful API**
 
     - Group: RestApi
-      - LtiService
-      - item
-      - delivery
       - result
       - test
       - user
+      - LtiService
+      - item
+      - delivery
     - Group: Extension
-      - Delivery Management
-      - Result core extension
-      - QTI test model
       - LTI library
       - LTI Delivery Tool Provider
       - TAO Rest API documentation
       - QTI item model
-  - **Section: Tutorials**
+      - Delivery Management
+      - Result core extension
+      - QTI test model
+  - **Section: Articles**
 
+    - Group: Version Changes
+      - TAO 3.0
+      - TAO 2.6 to 3.0
+      - TAO 3.0 to 3.1
     - Group: Forge
+      - Developer Guide
+      - Framework-Extensions
+      - How to make a new extension 3 0 v2
       - Item Types
       - QTI
-      - Data abstractions
       - Search using Solr
-      - FAQ
       - Testrunner
       - Unit test
+      - Data abstractions
+      - FAQ
       - Guidelines
       - Installation and Upgrading
-      - Administrator Guide
       - Logger
       - Results And Events
-      - Documentation for core components
       - JavaScript
-      - Generis Overview
       - Wiki
+      - Administrator Guide
+      - Documentation for core components
+      - Generis Overview
       - LDAP Authentication
       - Rest Services Layer
-      - Developer Guide
       - Server Migration
-      - Framework-Extensions
       - Tutorials
       - Users Management Model
-      - How to make a new extension 3 0 v2
     - Group: Legacy Versions
       - TAO 3.0
       - TAO 2.6
-    - Group: Version Changes
-      - TAO 3.0 to 3.1
-      - TAO 2.6 to 3.0
-      - TAO 3.0
   - **Section: Changelogs**
 
     - Group: Changelogs
-      - Changelog
       - Front End
+      - Changelog
