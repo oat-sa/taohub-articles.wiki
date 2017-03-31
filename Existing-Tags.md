@@ -6,7 +6,7 @@ skip: true
 > Tags are organized in groups and per document type. Document types are based on the origin of the file, e. g. *Technical documentation* for all files that come from extension wikis. Groups are either generated based on available meta information or from the syntax `Group:Tag` in a file’s meta data. Only tags that are linked to public documents are listed.
 
 This document is generated from the list of existing tags, **do not edit**. <br>
-Last revision: 2017-03-31 16:10:57
+Last revision: 2017-03-31 16:25:56
   - **Section: Technical Documentation**
 
     - Group: Theme Toolkit
