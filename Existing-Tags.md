@@ -6,9 +6,13 @@ skip: true
 > Tags are organized in groups and per document type. Document types are based on the origin of the file, e. g. *Technical documentation* for all files that come from extension wikis. Groups are either generated based on available meta information or from the syntax `Group:Tag` in a file’s meta data. Only tags that are linked to public documents are listed.
 
 This document is generated from the list of existing tags, **do not edit**. <br>
-Last revision: 2018-01-05 15:59:17
+Last revision: 2018-01-17 12:20:03
   - **Section: Technical Documentation**
 
+    - Group: Test Runner
+      - Configuration
+      - New Test Runner
+      - Plugins
     - Group: Theme Toolkit
       - Working with Grunt
       - Fonts
@@ -20,6 +24,7 @@ Last revision: 2018-01-05 15:59:17
       - QTI test model
       - LTI library
       - Test core extension
+      - qti
       - LTI Client Diagnostic
       - QTI test model
       - Test Booklets
@@ -28,11 +33,6 @@ Last revision: 2018-01-05 15:59:17
       - TAO Rest API documentation
       - Task Queue
       - LTI Delivery Tool Provider
-      - qti
-    - Group: Test Runner
-      - New Test Runner
-      - Plugins
-      - Configuration
   - **Section: TAO Hub Documentation**
 
     - Group: TaoHub Meta
@@ -55,12 +55,12 @@ Last revision: 2018-01-05 15:59:17
   - **Section: Restful API**
 
     - Group: Extension
+      - Delivery Management
       - Result core extension
       - QTI test model
       - LTI library
       - LTI Delivery Tool Provider
       - QTI item model
-      - Delivery Management
     - Group: RestApi
       - item
       - delivery
@@ -71,31 +71,31 @@ Last revision: 2018-01-05 15:59:17
   - **Section: Articles**
 
     - Group: Forge
+      - Unit test
+      - How to make a new extension 3 0 v2
       - Item Types
       - QTI
-      - Search using Solr
       - Data abstractions
-      - Testrunner
+      - Search using Solr
       - FAQ
-      - Guidelines
+      - Testrunner
       - JavaScript
-      - Installation and Upgrading
+      - Guidelines
       - Wiki
-      - Logger
+      - Installation and Upgrading
       - Administrator Guide
+      - Logger
       - Results And Events
       - Documentation for core components
-      - Generis Overview
       - LTI
+      - Generis Overview
       - Users Management Model
       - LDAP Authentication
       - Rest Services Layer
-      - Server Migration
       - Developer Guide
-      - Tutorials
+      - Server Migration
       - Framework-Extensions
-      - How to make a new extension 3 0 v2
-      - Unit test
+      - Tutorials
     - Group: Legacy Versions
       - TAO 3.0
       - TAO 2.6
@@ -104,6 +104,7 @@ Last revision: 2018-01-05 15:59:17
       - TAO 2.6 to 3.0
       - TAO 3.0
     - Group: Articles
+      - Backend
       - Frontend
       - Test Runner
       - PDF
@@ -115,7 +116,6 @@ Last revision: 2018-01-05 15:59:17
       - Developer Guide
       - Plugin
       - Library
-      - Backend
   - **Section: Changelogs**
 
     - Group: Changelogs
