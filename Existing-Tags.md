@@ -6,58 +6,92 @@ skip: true
 > Tags are organized in groups and per document type. Document types are based on the origin of the file, e. g. *Technical documentation* for all files that come from extension wikis. Groups are either generated based on available meta information or from the syntax `Group:Tag` in a file’s meta data. Only tags that are linked to public documents are listed.
 
 This document is generated from the list of existing tags, **do not edit**. <br>
-Last revision: 2018-01-17 12:20:03
+Last revision: 2020-11-01 14:46:43
   - **Section: Technical Documentation**
 
-    - Group: Test Runner
-      - Configuration
-      - New Test Runner
-      - Plugins
+    - Group: Extension
+      - Browser and OS diagnostic tool
+      - TAO Base
+      - Tao Sync
+      - LTI library
+      - Export Tools
+      - Generis Core
+      - Test core extension
+      - QTI test model
+      - Result core extension
+      - Tao Offline
+      - LTI library
+      - LTI Proctoring
+      - Development Tools
+      - Task Queue
+      - LTI Delivery Tool Provider
+      - TAO encryption
+      - Result visualisation
+      - Tao Sync Central Server
+      - Delivery Management
+      - Result core extension
+      - TAO Rest API documentation
+      - QTI test model
+      - OAT Oauth client
+      - Result storage for LTI
+      - Job Scheduler
+      - extension-tao-outcomerds
+      - Test Review
+      - qti
+      - TAO System Status
+      - TAO Base
+      - Test Publishing
+      - Delivery core extension
+      - LTI Client Diagnostic
+      - Result storage key-value implementation
+      - Tao Sync
+      - extension-tao-dac-simple
+      - Tao Offline
+      - Test Booklets
+      - Synchronization Client
+      - Statistics and aggregated data
     - Group: Theme Toolkit
-      - Working with Grunt
-      - Fonts
       - Modifying Interactions
       - TAO Extension
       - Item Structure
-    - Group: Extension
-      - Result core extension
-      - QTI test model
-      - LTI library
-      - Test core extension
-      - qti
-      - LTI Client Diagnostic
-      - QTI test model
-      - Test Booklets
-      - LTI Proctoring
-      - extension-tao-dac-simple
-      - TAO Rest API documentation
-      - Task Queue
-      - LTI Delivery Tool Provider
+      - Working with Grunt
+      - Fonts
+    - Group: Test Runner
+      - History
+      - New Test Runner
+      - Plugins
+      - Index
+      - Configuration
+    - Group: Results
+      - Exports
+    - Group: Scripting
+      - Writing Scripts
   - **Section: TAO Hub Documentation**
 
     - Group: TaoHub Meta
+      - Document Structure
       - Meta Data
       - Authors and Contributors
       - Tags and Tag Groups
-      - Document Structure
   - **Section: Style Guide**
 
     - Group: Style Guide
-      - Block Elements
-      - Colors
-      - Icons
-      - Checkboxes and Radio buttons
       - Grids
       - Tables
       - Buttons
       - Feedback Messages
       - Inline Elements
+      - Block Elements
+      - Colors
+      - Icons
+      - Checkboxes and Radio buttons
   - **Section: Restful API**
 
     - Group: Extension
       - Delivery Management
       - Result core extension
       - QTI test model
+      - Static deliveries
       - LTI library
       - LTI Delivery Tool Provider
       - QTI item model
@@ -66,58 +100,75 @@ Last revision: 2018-01-17 12:20:03
       - delivery
       - result
       - test
+      - Static Deliveries
       - user
       - LtiService
   - **Section: Articles**
 
     - Group: Forge
-      - Unit test
-      - How to make a new extension 3 0 v2
+      - Data abstractions
+      - Rest Services Layer
+      - FAQ
+      - Server Migration
+      - Guidelines
+      - LTI
+      - Tutorials
+      - Users Management Model
+      - Administrator Guide
       - Item Types
       - QTI
-      - Data abstractions
-      - Search using Solr
-      - FAQ
-      - Testrunner
-      - JavaScript
-      - Guidelines
-      - Wiki
-      - Installation and Upgrading
-      - Administrator Guide
-      - Logger
-      - Results And Events
       - Documentation for core components
-      - LTI
+      - Search using Solr
       - Generis Overview
-      - Users Management Model
-      - LDAP Authentication
-      - Rest Services Layer
+      - Testrunner
+      - Onboarding
+      - Unit test
+      - Installation and Upgrading
+      - Logger
       - Developer Guide
-      - Server Migration
+      - Results And Events
       - Framework-Extensions
-      - Tutorials
-    - Group: Legacy Versions
-      - TAO 3.0
-      - TAO 2.6
+      - Extension Development
+      - JavaScript
+      - Wiki
+      - LDAP Authentication
     - Group: Version Changes
       - TAO 3.0 to 3.1
+      - TAO 3.0
       - TAO 2.6 to 3.0
+    - Group: Legacy Versions
+      - TAO 2.6
       - TAO 3.0
     - Group: Articles
-      - Backend
       - Frontend
-      - Test Runner
+      - JavaScript
       - PDF
       - taoBooklet
-      - Installation and Upgrading
-      - JavaScript
-      - Math
-      - Tools
-      - Developer Guide
       - Plugin
       - Library
+      - Tools
+      - Installation and Upgrading
+      - Test Runner
+      - Backend
+      - Developer Guide
+    - Group: Frontend Architecture
+      - AMD & Require.js
+      - Component abstraction
+      - Coding guide
+      - Libraries
+      - Routing
+      - Build
+      - Events model
+      - Project structure
+    - Group: JavaScript Components
+      - Plugins model
+      - Calculator component overview
+    - Group: Debugging
+      - Remote debugging with VorlonJS
+    - Group: Frontend
+      - MathJax
   - **Section: Changelogs**
 
     - Group: Changelogs
-      - Changelog
       - Front End
+      - Changelog
